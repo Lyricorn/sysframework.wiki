@@ -5,7 +5,7 @@ Email is a set of protocols with an even more tortured history than PHP. Suffice
 
 PHPMailer is a popular and well-aged open-source library that provides an easy interface for sending mail securely. It takes care of the gotchas for you so you can concentrate on more important things.
 
-<?php
+`<?php
 // Include the PHPMailer library
 require_once('phpmailer-5.2.7/PHPMailerAutoload.php');
  
@@ -33,5 +33,5 @@ $mailer->Password = 'my smtp password';
  
 // All done!
 $mailer->Send();
-?>
+?>`
 
